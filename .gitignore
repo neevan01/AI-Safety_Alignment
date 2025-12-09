@@ -1,0 +1,50 @@
+# ----------------------------------------
+# Standard Python/ML Ignored Files
+# ----------------------------------------
+
+# Byte-compiled / optimized / temporary files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+*.egg
+*.egg-info/
+
+# Jupyter/iPython specific (Ignore saved state)
+.ipynb_checkpoints
+
+# Environment/Dependency directories
+# ----------------------------------------
+# Conda Environment directory (Crucial to ignore!)
+# This is usually a symbolic link in the repo root pointing to the actual environment
+align_env/
+.conda/
+
+# Pip dependencies
+.env/
+venv/
+env/
+
+# Data and Models (Avoid committing large files)
+# ----------------------------------------
+# Local data storage
+data/
+datasets/
+models/
+
+# Logs and Checkpoints
+runs/
+logs/
+checkpoints/
+
+# Operating System and Editor specific
+# ----------------------------------------
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Popular IDEs (VS Code, PyCharm, etc.)
+.vscode/
+.idea/

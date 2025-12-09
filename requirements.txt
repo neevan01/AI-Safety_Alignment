@@ -1,0 +1,18 @@
+# Core Data Science / Math
+numpy
+pandas
+scikit-learn
+matplotlib
+
+# Core ML Framework (PyTorch recommended for research)
+torch
+torchvision
+torchaudio
+
+# HuggingFace Transformers (Essential for AI Safety/Alignment)
+transformers
+datasets
+
+# Utility
+jupyter
+tqdm
